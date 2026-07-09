@@ -1,0 +1,38 @@
+{
+  "name": "deslop",
+  "version": "0.1.0",
+  "description": "Strip AI writing tells from prose so it reads like a person wrote it, not a model.",
+  "author": {
+    "name": "hap.team",
+    "url": "https://github.com/hap-team"
+  },
+  "homepage": "https://github.com/hap-team/deslop",
+  "repository": "https://github.com/hap-team/deslop",
+  "license": "MIT",
+  "keywords": [
+    "anti-slop",
+    "ai-slop",
+    "humanize",
+    "writing",
+    "codex",
+    "claude-code"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "deslop",
+    "shortDescription": "Strip AI writing tells from prose.",
+    "longDescription": "deslop detects and rewrites AI writing tells (throat-clearing openers, binary contrasts, false agency, em-dashes, hedges) and scores the result, so drafts read like a person wrote them. Supports voice profiles in Codex and Claude Code.",
+    "developerName": "hap.team",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/hap-team/deslop",
+    "defaultPrompt": [
+      "Deslop this draft.",
+      "Rewrite this to remove AI writing tells.",
+      "Deslop this using my voice profile."
+    ]
+  }
+}

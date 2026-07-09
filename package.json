@@ -1,0 +1,9 @@
+{
+  "name": "deslop",
+  "description": "Strip AI writing tells from prose. A portable anti-slop skill for Claude Code, Codex, and other agents.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "hap.team (https://github.com/hap-team)",
+  "homepage": "https://github.com/hap-team/deslop",
+  "keywords": ["anti-slop", "ai-slop", "humanize", "ai-writing", "claude-code", "codex", "claude-skill", "plugin"]
+}
