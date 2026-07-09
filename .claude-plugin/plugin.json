@@ -1,0 +1,9 @@
+{
+  "name": "deslop",
+  "description": "Strip AI writing tells from prose. A portable anti-slop skill that makes drafts read like a person wrote them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hap.team",
+    "url": "https://github.com/hap-team"
+  }
+}
