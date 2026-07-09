@@ -1,0 +1,19 @@
+{
+  "name": "hap-team",
+  "owner": {
+    "name": "hap.team",
+    "url": "https://github.com/hap-team"
+  },
+  "plugins": [
+    {
+      "name": "deslop",
+      "source": "./",
+      "description": "Strip AI writing tells from prose so it reads like a person wrote it, not a model.",
+      "version": "0.1.0",
+      "author": {
+        "name": "hap.team",
+        "url": "https://github.com/hap-team"
+      }
+    }
+  ]
+}
